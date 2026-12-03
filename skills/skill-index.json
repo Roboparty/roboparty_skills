@@ -1,7 +1,7 @@
 {
   "revision": "local",
   "generated": "roboparty-skills",
-  "count": 42,
+  "count": 43,
   "skills": [
     {
       "name": "rpo-introduction",
@@ -313,6 +313,14 @@
       "description": "Reference the RP1.4 PRD V2.0: HMI, cognition/decision, ecosystem (teleop, joystick, OTA, API/SDK, open-source scope).",
       "triggers": "PRD,产品需求,RP1.4,功能需求,HMI,生态,OTA,定义",
       "install": "gh repo clone Roboparty/roboparty-skills, then copy skills/rp1-prd/ into the client skills dir (~/.claude/skills, ~/.codex/skills or ~/.cursor/skills)"
+    },
+    {
+      "name": "rp1-qa",
+      "category": "RP1 服务与支持",
+      "description": "Answer frequently asked questions about RP1 (open-source and PRO beta editions) from the official RP1 QA.",
+      "triggers": "RP1常见QA,RP1常见问题,RP1 QA,RP1 FAQ,RP1开源版,RP1 PRO,RP1选型,RP1内测版,RP1质保,RP1参数",
+      "install": "gh repo clone Roboparty/roboparty_skills, then copy skills/rp1-qa/ into the client skills dir (~/.claude/skills, ~/.codex/skills or ~/.cursor/skills)",
+      "url": "https://roboparty.feishu.cn/wiki/TYKMwX2yOip3tdk02MJcg0XInoe"
     },
     {
       "name": "roboparty-docs",

@@ -99,12 +99,13 @@ For RP1 development, start with `rp1-overview`, then move into `rp1-main-control
 
 ## Skill map
 
-**42 skills** covering the full lifecycle.
+**43 skills** covering the full lifecycle.
 
 | Category | Skills |
 |---|---|
 | RP1 embedded firmware | `rp1-main-controller`, `rp1-bsp-firmware` |
 | RP1 overview | `rp1-overview`, `rp1-safety`, `rp1-prd` |
+| RP1 service and support | `rp1-qa` |
 | RP1 mechanism | `rp1-mechanism` |
 | RP1 model deployment | `rp1-description`, `rp1-deploy`, `rp1-dexhand`, `rp1-navigation`, `rp1-joystick-teleop` |
 | RP1 testing and open hardware | `rp1-test`, `rp1-hardware-open` |

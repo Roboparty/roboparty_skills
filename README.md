@@ -99,12 +99,13 @@ RP1 开发链路则从 `rp1-overview` 开始，按需进入 `rp1-main-controller
 
 ## 技能地图
 
-共 **42 个技能**，覆盖从入门到维护的完整链路。
+共 **43 个技能**，覆盖从入门到维护的完整链路。
 
 | 分类 | 技能 |
 |---|---|
 | RP1 嵌入式固件 | `rp1-main-controller`, `rp1-bsp-firmware` |
 | RP1 总览 | `rp1-overview`, `rp1-safety`, `rp1-prd` |
+| RP1 服务与支持 | `rp1-qa` |
 | RP1 机械结构 | `rp1-mechanism` |
 | RP1 模型部署 | `rp1-description`, `rp1-deploy`, `rp1-dexhand`, `rp1-navigation`, `rp1-joystick-teleop` |
 | RP1 测试与开源 | `rp1-test`, `rp1-hardware-open` |
