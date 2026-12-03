@@ -328,7 +328,7 @@
       "description": "Search official RoboParty docs and RP1 GitHub docs before answering.",
       "triggers": "文档,手册,烧录,标定,CANFD,ROS2,SDK,部署,报错",
       "install": "copy skills/roboparty-docs/ into the client skills dir",
-      "url": "https://roboparty.com/roboto_origin/doc"
+      "url": "https://roboparty.com/documents/roboto-01"
     },
     {
       "name": "article-writer",

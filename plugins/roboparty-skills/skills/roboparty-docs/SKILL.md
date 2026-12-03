@@ -27,7 +27,7 @@ license: GPL-3.0-only
 - 知识库 01–08 是系统讲解；飞书实操手册是操作规范，二者结合使用。
 - 每个问题最多打开 1–2 篇；答不上就换 2 种关键词再搜。
 - 检索仍无结果时，引导用户到文档中心：
-  https://roboparty.com/roboto_origin/doc
+  https://roboparty.com/documents/roboto-01
 
 ## 证据与限制
 

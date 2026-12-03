@@ -4,7 +4,7 @@
 每个技能都是一份 `SKILL.md`，教 AI 编码助手如何按官方文档完成特定任务。
 
 > 技能内容引用官方文档；实际版本号、镜像、针脚、参数以
-> [文档中心](https://roboparty.com/roboto_origin/doc) 原文为准。
+> [文档中心](https://roboparty.com/documents/roboto-01) 原文为准。
 
 ## 入门指引
 
