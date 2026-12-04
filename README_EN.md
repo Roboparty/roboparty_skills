@@ -10,7 +10,7 @@ An open-source skill collection for **Roboto Origin** and **RP1**: flashing, wir
 
 [![License](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Roboparty/roboparty_skills?display_name=tag)](https://github.com/Roboparty/roboparty_skills/releases)
-[![Docs](https://img.shields.io/badge/docs-roboparty.com-0ea5e9)](https://roboparty.com/roboto_origin/doc)
+[![Docs](https://img.shields.io/badge/docs-roboparty.com-0ea5e9)](https://roboparty.com/documents/roboto-01)
 [![MCP](https://img.shields.io/badge/runtime-roboparty__mcp-6f42c1)](https://github.com/Roboparty/roboparty_mcp)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Roboparty/roboparty_skills/pulls)
 
@@ -99,12 +99,13 @@ For RP1 development, start with `rp1-overview`, then move into `rp1-main-control
 
 ## Skill map
 
-**42 skills** covering the full lifecycle.
+**43 skills** covering the full lifecycle.
 
 | Category | Skills |
 |---|---|
 | RP1 embedded firmware | `rp1-main-controller`, `rp1-bsp-firmware` |
 | RP1 overview | `rp1-overview`, `rp1-safety`, `rp1-prd` |
+| RP1 service and support | `rp1-qa` |
 | RP1 mechanism | `rp1-mechanism` |
 | RP1 model deployment | `rp1-description`, `rp1-deploy`, `rp1-dexhand`, `rp1-navigation`, `rp1-joystick-teleop` |
 | RP1 testing and open hardware | `rp1-test`, `rp1-hardware-open` |
@@ -169,7 +170,7 @@ Before submitting:
 ## Ecosystem
 
 - Website: <https://roboparty.com>
-- Documentation: <https://roboparty.com/roboto_origin/doc>
+- Documentation: <https://roboparty.com/documents/roboto-01>
 - MCP runtime: [Roboparty/roboparty_mcp](https://github.com/Roboparty/roboparty_mcp)
 - Issues: [GitHub Issues](https://github.com/Roboparty/roboparty_skills/issues)
 

@@ -4,7 +4,7 @@
 每个技能都是一份 `SKILL.md`，教 AI 编码助手如何按官方文档完成特定任务。
 
 > 技能内容引用官方文档；实际版本号、镜像、针脚、参数以
-> [文档中心](https://roboparty.com/roboto_origin/doc) 原文为准。
+> [文档中心](https://roboparty.com/documents/roboto-01) 原文为准。
 
 ## 入门指引
 
@@ -137,6 +137,12 @@
 | --- | --- | --- |
 | `rp1-test` | 测试用例、台架、上位机、测试数据库 | rp1_test（可能私有） |
 | `rp1-hardware-open` | Docs/Mechanic/PCB/Harness/BOM 硬件开源包 | rp1_hardware（可能私有） |
+
+## RP1 服务与支持
+
+| 技能 | 作用 | 权威来源 |
+| --- | --- | --- |
+| `rp1-qa` | RP1 内测版/开源版与 PRO 常见问题官方答案 | RP1常见QA |
 
 > 私有仓库（rp1_hardware、rp1_test）无权限时找袁敬博开通，加入 RoboParty 组织。
 

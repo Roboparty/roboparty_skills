@@ -10,7 +10,7 @@
 
 [![License](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Roboparty/roboparty_skills?display_name=tag)](https://github.com/Roboparty/roboparty_skills/releases)
-[![Docs](https://img.shields.io/badge/docs-roboparty.com-0ea5e9)](https://roboparty.com/roboto_origin/doc)
+[![Docs](https://img.shields.io/badge/docs-roboparty.com-0ea5e9)](https://roboparty.com/documents/roboto-01)
 [![MCP](https://img.shields.io/badge/runtime-roboparty__mcp-6f42c1)](https://github.com/Roboparty/roboparty_mcp)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Roboparty/roboparty_skills/pulls)
 
@@ -99,12 +99,13 @@ RP1 开发链路则从 `rp1-overview` 开始，按需进入 `rp1-main-controller
 
 ## 技能地图
 
-共 **42 个技能**，覆盖从入门到维护的完整链路。
+共 **43 个技能**，覆盖从入门到维护的完整链路。
 
 | 分类 | 技能 |
 |---|---|
 | RP1 嵌入式固件 | `rp1-main-controller`, `rp1-bsp-firmware` |
 | RP1 总览 | `rp1-overview`, `rp1-safety`, `rp1-prd` |
+| RP1 服务与支持 | `rp1-qa` |
 | RP1 机械结构 | `rp1-mechanism` |
 | RP1 模型部署 | `rp1-description`, `rp1-deploy`, `rp1-dexhand`, `rp1-navigation`, `rp1-joystick-teleop` |
 | RP1 测试与开源 | `rp1-test`, `rp1-hardware-open` |
@@ -169,7 +170,7 @@ node scripts/validate-release.mjs
 ## 生态
 
 - 官网：<https://roboparty.com>
-- 文档中心：<https://roboparty.com/roboto_origin/doc>
+- 文档中心：<https://roboparty.com/documents/roboto-01>
 - MCP 运行时：[Roboparty/roboparty_mcp](https://github.com/Roboparty/roboparty_mcp)
 - 问题与建议：[Issues](https://github.com/Roboparty/roboparty_skills/issues)
 

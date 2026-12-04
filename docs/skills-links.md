@@ -8,7 +8,7 @@
 
 ### roboparty-docs
 
-- [https://roboparty.com/roboto_origin/doc](https://roboparty.com/roboto_origin/doc)
+- [https://roboparty.com/documents/roboto-01](https://roboparty.com/documents/roboto-01)
 
 ### rp1-bfm
 
@@ -174,7 +174,7 @@
 
 ## 去重后的链接
 
-- [https://roboparty.com/roboto_origin/doc](https://roboparty.com/roboto_origin/doc)  
+- [https://roboparty.com/documents/roboto-01](https://roboparty.com/documents/roboto-01)  
   来源：roboparty-docs
 
 - [RP1 行为基础模型](https://github.com/Roboparty/UFO)  
