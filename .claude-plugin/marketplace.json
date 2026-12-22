@@ -10,7 +10,7 @@
       "source": "./plugins/roboparty-skills",
       "description": "Open-source Agent Skills for RoboParty Roboto Origin (RPO) and RP1 humanoid robots: flashing, wiring, calibration, debugging, training and deployment.",
       "category": "Robotics",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "icon": "https://roboparty.com/favicon.ico",
       "keywords": [
         "roboparty",

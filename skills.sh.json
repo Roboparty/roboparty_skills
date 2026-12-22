@@ -1,7 +1,7 @@
 {
   "name": "roboparty-skills",
   "description": "Open-source RoboParty Agent Skills for Roboto Origin (RPO) and RP1 humanoid robots: safety, flashing, wiring, calibration, hardware, motion control, RL training, navigation, deployment and community.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "owner": "RoboParty",
   "homepage": "https://github.com/Roboparty/roboparty-skills",
   "docs": "https://roboparty.com/documents/roboto-01",
